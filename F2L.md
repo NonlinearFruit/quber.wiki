@@ -1,4 +1,11 @@
-**Isolated**
+## Table of Contents
+ - [Isolated](#isolated)
+ - [Hung](#hung)
+ - [Fallen](#fallen)
+ - [Trapdoor](#trapdoor)
+ - [Buried](#buried)
+
+### Isolated
 
 |Case #|Case Image|Algorithm| |Algorithm|Case Image|Case #|
 |------|----------|---------|-|------|----------|---------|
@@ -9,7 +16,7 @@
 |19 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var19.PNG)|U R U2 R' U (R U' R') ||y' U' R' U2 R U' (R' U R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var20.PNG)|20|
 |21 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var21.PNG)|U2 R U R' U (R U' R') ||y' U2 R' U' R U' (R' U R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var22.PNG)|22|
 
-**Hung**
+### Hung
 
 |Case #|Case Image|Algorithm| |Algorithm|Case Image|Case #|
 |------|----------|---------|-|------|----------|---------|
@@ -20,7 +27,7 @@
 |17 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var17.PNG)|R U2' R' U' (R U R') ||y' R' U2 R U(R' U' R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var18.PNG)|18|
 |23 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var23.PNG)|y' U R' U2 R y R U2 R' U R U' R' ||U' R U2' R' y' R' U2 R U' R' U R |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var24.PNG)|24|
 
-**Sunk**
+### Fallen
 
 |Case #|Case Image|Algorithm| |Algorithm|Case Image|Case #|
 |------|----------|---------|-|------|----------|---------|
@@ -28,7 +35,7 @@
 |27 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var27.PNG)|y' R' U' R U (R' U' R) ||R U R' U' (R U R') |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var28.PNG)|28|
 |29 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var29.PNG)|R U' R' U(R U' R') ||y' R' U R U' (R' U R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var30.PNG)|30|
 
-**Trapdoor**
+### Trapdoor
 
 |Case #|Case Image|Algorithm| |Algorithm|Case Image|Case #|
 |------|----------|---------|-|------|----------|---------|
@@ -36,7 +43,7 @@
 |33 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var33.PNG)|U' R U R' d(R' U' R) ||d R' U' R d' (R U R') |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var34.PNG)|34|
 |35 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var35.PNG)|R U' R' d(R' U R)||[R U R' U'][R U R' U'](R U R') |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var36.PNG)|36|
 
-**Contained**
+### Buried
 
 |Case #|Case Image|Algorithm| |Algorithm|Case Image|Case #|
 |------|----------|---------|-|------|----------|---------|

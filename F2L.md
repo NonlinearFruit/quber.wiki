@@ -1,9 +1,10 @@
 ## Table of Contents
  - [Isolated](#isolated)
    - [Tail](#tail)
-   - [Wing](#wing)
    - [Broken Tail](#broken-tail)
+   - [Wing](#wing)
    - [Broken Wing](#broken-wing)
+   - [Other](#other)
  - [Hung](#hung)
    - [Hangnail](#hangnail)
    - [Broken Hangnail](#broken-hangnail)
@@ -12,8 +13,17 @@
    - [Hangup](#hangup)
    - [Broken Hangup](#broken-hangup)
  - [Fallen](#fallen)
+   - [Fall Down](#fall-down)
+   - [Fallout](#fallout)
+   - [Decapitated](#decapitated)
  - [Hunted](#hunted)
+   - [Standing](#standing)
+   - [Broken Standing](#broken-standing)
+   - [Reclined](#reclined)
  - [Buried](#buried)
+   - [Hatchet](#hatchet)
+   - [Broken Hatchet](#broken-hatchet)
+   - [Broken F2L](#broken-f2l)
 
 ### Isolated
 
@@ -23,7 +33,7 @@
 |<a id="broken-tail">Broken Tail</a>|11 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var11.PNG)|d R' U' R U'(R' U' R) ||U' R U R' U(R U R') |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var12.PNG)|12|
 |<a id="wing">Wing</a>|5 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var5.PNG)|U' R U2' R' U2 (R U' R') ||d R' U2 R U2' (R' U R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var6.PNG)|6|
 |<a id="broken-wing">Broken Wing</a>|9 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var9.PNG)|y' (R' U' R) ||(R U R') |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var10.PNG)|10|
-||19 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var19.PNG)|U R U2 R' U (R U' R') ||y' U' R' U2 R U' (R' U R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var20.PNG)|20|
+|<a id="other">Other</a>|19 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var19.PNG)|U R U2 R' U (R U' R') ||y' U' R' U2 R U' (R' U R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var20.PNG)|20|
 ||21 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var21.PNG)|U2 R U R' U (R U' R') ||y' U2 R' U' R U' (R' U R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var22.PNG)|22|
 
 ### Hung
@@ -42,22 +52,22 @@
 
 |Need|Case #|Case Image|Algorithm| |Algorithm|Case Image|Case #|
 |----|------|----------|---------|-|---------|----------|------|
-|<a id=""></a>|25 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var25.PNG)|U R U' R' d' (L' U L) ||y' U' R' U R r' U' R U M' |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var26.PNG)|26|
-|<a id=""></a>|27 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var27.PNG)|y' R' U' R U (R' U' R) ||R U R' U' (R U R') |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var28.PNG)|28|
-|<a id=""></a>|29 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var29.PNG)|R U' R' U(R U' R') ||y' R' U R U' (R' U R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var30.PNG)|30|
+|<a id="fall-down">Fall Down</a>|25 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var25.PNG)|U R U' R' d' (L' U L) ||y' U' R' U R r' U' R U M' |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var26.PNG)|26|
+|<a id="fallout">Fallout</a>|27 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var27.PNG)|y' R' U' R U (R' U' R) ||R U R' U' (R U R') |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var28.PNG)|28|
+|<a id="decapitated">Decapitated</a>|29 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var29.PNG)|R U' R' U(R U' R') ||y' R' U R U' (R' U R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var30.PNG)|30|
 
 ### Hunted
 
 |Name|Case #|Case Image|Algorithm| |Algorithm|Case Image|Case #|
 |----|------|----------|---------|-|---------|----------|------|
-|<a id=""></a>|31 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var31.PNG)|U' R U' R' U2 (R U' R') ||d R' U R U2 (R' U R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var32.PNG)|32|
-|<a id=""></a>|33 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var33.PNG)|U' R U R' d(R' U' R) ||d R' U' R d' (R U R') |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var34.PNG)|34|
-|<a id=""></a>|35 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var35.PNG)|R U' R' d(R' U R)||[R U R' U'][R U R' U'](R U R') |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var36.PNG)|36|
+|<a id="standing">Standing</a>|31 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var31.PNG)|U' R U' R' U2 (R U' R') ||d R' U R U2 (R' U R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var32.PNG)|32|
+|<a id="broken-standing">Broken Standing</a>|33 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var33.PNG)|U' R U R' d(R' U' R) ||d R' U' R d' (R U R') |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var34.PNG)|34|
+|<a id="reclined">Reclined</a>|35 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var35.PNG)|R U' R' d(R' U R)||[R U R' U'][R U R' U'](R U R') |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var36.PNG)|36|
 
 ### Buried
 
 |Name|Case #|Case Image|Algorithm| |Algorithm|Case Image|Case #|
 |----|------|----------|---------|-|---------|----------|------|
-|<a id=""></a>|37 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var37.PNG)|R U' R' U' R U R' U2(R U' R') ||R U R' U2 R U' R' U(R U R') |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var38.PNG)|38|
-|<a id=""></a>|39 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var39.PNG)|R U' R' d R' U' R U' (R' U' R) ||R U R' U' R U' R' U2 y' (R' U' R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var40.PNG)|40|
-|<a id=""></a>|41 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var41.PNG)|R U' R' U y' R' U2 R U2' (R' U R)|
+|<a id="hatchet">Hatchet</a>|37 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var37.PNG)|R U' R' U' R U R' U2(R U' R') ||R U R' U2 R U' R' U(R U R') |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var38.PNG)|38|
+|<a id="broken-hatchet">Broken Hatchet</a>|39 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var39.PNG)|R U' R' d R' U' R U' (R' U' R) ||R U R' U' R U' R' U2 y' (R' U' R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var40.PNG)|40|
+|<a id="broken-f2l">Broken F2L</a>|41 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var41.PNG)|R U' R' U y' R' U2 R U2' (R' U R)|

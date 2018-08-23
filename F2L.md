@@ -4,7 +4,7 @@
    - [Broken Tail](#broken-tail)
    - [Wing](#wing)
    - [Broken Wing](#broken-wing)
-   - [Other](#other)
+   - [Drumstick](#drumstick)
  - [Hung](#hung)
    - [Hangnail](#hangnail)
    - [Broken Hangnail](#broken-hangnail)
@@ -16,7 +16,7 @@
    - [Fall Down](#fall-down)
    - [Fallout](#fallout)
    - [Decapitated](#decapitated)
- - [Hunted](#hunted)
+ - [Stacked](#stacked)
    - [Standing](#standing)
    - [Broken Standing](#broken-standing)
    - [Reclined](#reclined)
@@ -33,7 +33,7 @@
 |<a id="broken-tail">Broken Tail</a>|11 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var11.PNG)|d R' U' R U'(R' U' R) ||U' R U R' U(R U R') |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var12.PNG)|12|
 |<a id="wing">Wing</a>|5 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var5.PNG)|U' R U2' R' U2 (R U' R') ||d R' U2 R U2' (R' U R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var6.PNG)|6|
 |<a id="broken-wing">Broken Wing</a>|9 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var9.PNG)|y' (R' U' R) ||(R U R') |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var10.PNG)|10|
-|<a id="other">Other</a>|19 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var19.PNG)|U R U2 R' U (R U' R') ||y' U' R' U2 R U' (R' U R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var20.PNG)|20|
+|<a id="drumstick">Drumstick</a>|19 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var19.PNG)|U R U2 R' U (R U' R') ||y' U' R' U2 R U' (R' U R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var20.PNG)|20|
 ||21 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var21.PNG)|U2 R U R' U (R U' R') ||y' U2 R' U' R U' (R' U R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var22.PNG)|22|
 
 ### Hung
@@ -56,7 +56,7 @@
 |<a id="fallout">Fallout</a>|27 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var27.PNG)|y' R' U' R U (R' U' R) ||R U R' U' (R U R') |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var28.PNG)|28|
 |<a id="decapitated">Decapitated</a>|29 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var29.PNG)|R U' R' U(R U' R') ||y' R' U R U' (R' U R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var30.PNG)|30|
 
-### Hunted
+### Stacked
 
 |Name|Case #|Case Image|Algorithm| |Algorithm|Case Image|Case #|
 |----|------|----------|---------|-|---------|----------|------|

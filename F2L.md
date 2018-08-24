@@ -21,6 +21,7 @@
    - [Standing](#standing)
    - [Broken Standing](#broken-standing)
    - [Reclined](#reclined)
+   - [Broken Reclined](#broken-reclined)
  - [Buried](#buried)
    - [Hatchet](#hatchet)
    - [Broken Hatchet](#broken-hatchet)
@@ -64,7 +65,8 @@
 |----|------|----------|---------|-|---------|----------|------|
 |<a id="standing">Standing</a>|31 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var31.PNG)|U' R U' R' U2 (R U' R') ||d R' U R U2 (R' U R) |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var32.PNG)|32|
 |<a id="broken-standing">Broken Standing</a>|33 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var33.PNG)|U' R U R' d(R' U' R) ||d R' U' R d' (R U R') |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var34.PNG)|34|
-|<a id="reclined">Reclined</a>|35 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var35.PNG)|R U' R' d(R' U R)||[R U R' U'][R U R' U'](R U R') |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var36.PNG)|36|
+|<a id="reclined">Reclined</a>|35 |![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var35.PNG)|R U' R' d(R' U R)|||||
+|<a id="broken-reclined">Broken Reclined</a>|36|![n](https://github.com/NonlinearFruit/Quber/blob/master/screenshots/F2L/f2l-var36.PNG)|(R U R' U')(R U R' U')(R U R') |||||
 
 ### Buried
 

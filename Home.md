@@ -5,3 +5,4 @@ Here are some algorithms I keep needing but don't remember.
  - [Old Pochmann](https://www.speedcubereview.com/blind-solving-algorithms.html)
  - Cube in a cube in a cube: U' L' U' F' R2 B' R F U B2 U B' L U' F U R F'
  - Cube in a cube: F L F U' R U F2 L2 U' L' B D' B' L2 U
+ - [Advanced F2L](https://drive.google.com/file/d/1nzAXYUWZJ6H2wIOXaHdWXep3W57tArbR/view)

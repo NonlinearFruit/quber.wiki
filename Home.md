@@ -1,6 +1,7 @@
 Welcome to the Quber wiki!
 
 Here are some algorithms I keep needing but don't remember.
+ - [Notation](https://ruwix.com/the-rubiks-cube/notation/)
  - [5x5 Last Two Edge](http://sirwaffle.weebly.com/5x5-last-two-edge-algorithms.html)
  - [4x4 Corner and Edge](https://puzzling.stackexchange.com/a/416)
    - [Additional Case](http://www.speedcubing.com/chris/4-movelist3.html)
